@@ -57,7 +57,7 @@ The application features four interactive tools accessible through a dark-themed
 
 ## Running the Application
 
-From the project directory, run:
+From the project directory within /src, run:
 
 ```bash
 python main.py
