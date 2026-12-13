@@ -8,9 +8,9 @@ https://github.com/user-attachments/assets/08f3e7f0-a351-4160-add4-6b8f5164e31c
 
 ## Project Description
 
-TrigLab is an interactive trigonometry and geometry simulator developed in Python. Its purpose is to help students understand mathematical concepts through interactive visualizations rather than relying solely on static diagrams and formulas.
+TrigLab is an interactive trigonometry simulator developed in Python. Its purpose is to help students understand mathematical concepts through interactive visualizations rather than relying solely on static diagrams and formulas.
 
-The application features four interactive tools accessible through a dark-themed graphical user interface with sidebar navigation. Users can adjust mathematical parameters and immediately observe how their changes affect visualizations and calculated results.
+The application features four interactive tools accessible through a dark-themed graphical user interface with sidebar navigation. Users can adjust mathematical parameters and observe how their changes affect visualizations and calculated results.
 
 ## Features
 
