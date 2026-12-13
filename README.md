@@ -2,7 +2,9 @@
 
 **CISC 121 Final Project**
 
-**Demonstration video:** [Watch the TrigLab demonstration](INSERT_VIDEO_URL_HERE)
+**Demonstration video:** [Download](https://github.com/Sandman2-0/TrigLab/blob/0175999c06268f894b36429a15d7cc486be9a2c9/TrigLab_Demo.mp4)
+
+https://github.com/user-attachments/assets/08f3e7f0-a351-4160-add4-6b8f5164e31c
 
 ## Project Description
 
